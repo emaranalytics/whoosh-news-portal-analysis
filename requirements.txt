@@ -1,0 +1,10 @@
+# For Selenium version
+undetected-chromedriver>=3.5.5
+selenium>=4.15.0
+
+# For Playwright version
+playwright>=1.40.0
+
+# Common dependencies
+beautifulsoup4>=4.12.0
+requests>=2.31.0

@@ -1,0 +1,11 @@
+{
+  "job_name": "batches/ncxr7u9ny4wvviccr0k3z4dag0q1oohjfa5u",
+  "total_rows": 4000,
+  "sentiment_distribution": {
+    "neutral": 4000
+  },
+  "succeeded": 0,
+  "failed": 4000,
+  "output_csv": "/home/ridwan/App/python/Kuliah/Media Social Analysis/News Analysis/news_portal/all_news_4000_with_sentiment.csv",
+  "completed_at": "2025-10-31T01:52:46.273302"
+}
