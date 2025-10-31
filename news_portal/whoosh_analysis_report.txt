@@ -2,7 +2,7 @@
 COMPREHENSIVE ANALYSIS OF WHOOSH NEWS ARTICLES
 ======================================================================
 
-Generated: 2025-10-31 02:14:13
+Generated: 2025-10-31 10:35:40
 
 Dataset: 2777 articles
 
@@ -85,16 +85,16 @@ Dataset: 2777 articles
 ======================================================================
 6. SAMPLE ARTICLE TITLES
 ======================================================================
-   1. Menakar Konsekuensi jika Gagal Bayar Utang Whoosh
-   2. Kereta Cepat Whoosh Angkut 21.000 Penumpang di Libur Panjang Idul Adha
-   3. Hore! Stasiun Whoosh Karawang Resmi Dibuka, Segini Harga Tiketnya
-   4. Akhirnya Batalkan dan Ubah Tiket Whoosh Bisa Online, Ini Caranya
-   5. Danantara Ikut Bereskan Utang Kereta Cepat, Lirik Opsi Restrukturisasi
-   6. KCIC Batalkan Sejumlah Perjalanan Whoosh Imbas Gempa Bekasi
-   7. Whoosh Beroperasi 62 Perjalanan/Hari, Ini Jadwal Paling Diincar
-   8. Belajar dari Whoosh, Luhut Sarankan Proyek Kereta Cepat Jakarta-Surabaya Lebih Hemat
-   9. Whoosh Sudah Angkut 7,8 Juta Orang Sejak Awal Beroperasi
-  10. 15 Ribu Orang Sudah Naik Whoosh Selama 6 Hari Pengoperasian
+   1. KPK soal Kans Panggil Pihak Perusahaan Terkait Dugaan Korupsi Whoosh
+   2. Marc Klok Terdampak Pembatalan Perjalanan Whoosh Gegara Gempa M 4,9 Bandung
+   3. KAI Bakal Bahas Utang Kereta Cepat dengan Danantara
+   4. Prabowo Perintahkan Airlangga, Purbaya, hingga Rosan Cari Skema Terbaik Terkait Utang Whoosh
+   5. KAI Bakal Bahas Utang Kereta Cepat dengan Danantara
+   6. 1 Whoosh Setara Bangun Hampir 5 Menara Burj Khalifa
+   7. RK Klaim Malaysia Iri Melihat Transisi Pemerintahan dan Whoosh di RI
+   8. Jadwal Kereta Cepat Whoosh dan KA Feeder Februari 2024
+   9. Siap-siap! Kapal Pesiar Star Voyager Bakal Berlabuh di Jakarta Bulan Depan
+  10. Danantara Turun Tangan Bereskan Utang Kereta Cepat
 
 
 ======================================================================

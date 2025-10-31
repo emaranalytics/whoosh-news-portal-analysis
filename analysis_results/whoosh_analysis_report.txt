@@ -1,0 +1,111 @@
+======================================================================
+COMPREHENSIVE ANALYSIS OF WHOOSH NEWS ARTICLES
+======================================================================
+
+Generated: 2025-10-31 10:38:20
+
+Dataset: 2777 articles
+
+
+======================================================================
+1. OVERVIEW
+======================================================================
+  • Total Articles: 2777
+  • Unique Domains: 22
+  • Date Range: 2015-05-05 21:00:02 to 2025-10-31 02:08:35
+  • Avg Text Length: 2576 characters
+  • Avg Summary Length: 702 characters
+  • Articles with Keywords: 2777
+  • Articles with Images: 2777
+
+
+======================================================================
+2. TOP NEWS SOURCES
+======================================================================
+   1. finance.detik.com                        -  640 articles (23.05%)
+   2. cnnindonesia.com                         -  589 articles (21.21%)
+   3. news.detik.com                           -  385 articles (13.86%)
+   4. detik.com                                -  313 articles (11.27%)
+   5. travel.detik.com                         -  199 articles ( 7.17%)
+   6. liputan6.com                             -  161 articles ( 5.80%)
+   7. video.kompas.com                         -   93 articles ( 3.35%)
+   8. tempo.co                                 -   84 articles ( 3.02%)
+   9. money.kompas.com                         -   83 articles ( 2.99%)
+  10. 20.detik.com                             -   60 articles ( 2.16%)
+
+
+======================================================================
+3. TOPIC DISTRIBUTION
+======================================================================
+  • Operations                               -  551 articles (19.84%)
+  • Finance/Investment                       -  402 articles (14.48%)
+  • Ticket/Pricing                           -  335 articles (12.06%)
+  • Infrastructure                           -  316 articles (11.38%)
+  • Government/Politics                      -  251 articles ( 9.04%)
+  • KPK/Corruption                           -  141 articles ( 5.08%)
+  • Issues/Problems                          -   69 articles ( 2.48%)
+
+
+======================================================================
+4. TOP KEYWORDS
+======================================================================
+   1. yang                                     - 2219 mentions
+   2. whoosh                                   - 2011 mentions
+   3. dan                                      - 1628 mentions
+   4. kereta                                   - 1574 mentions
+   5. di                                       - 1553 mentions
+   6. cepat                                    - 1195 mentions
+   7. untuk                                    -  913 mentions
+   8. ini                                      -  885 mentions
+   9. penumpang                                -  674 mentions
+  10. dari                                     -  626 mentions
+  11. dengan                                   -  595 mentions
+  12. stasiun                                  -  487 mentions
+  13. perjalanan                               -  487 mentions
+  14. kcic                                     -  468 mentions
+  15. itu                                      -  443 mentions
+  16. proyek                                   -  378 mentions
+  17. utang                                    -  355 mentions
+  18. tiket                                    -  347 mentions
+  19. pada                                     -  336 mentions
+  20. ke                                       -  310 mentions
+
+
+======================================================================
+5. CONTENT CHARACTERISTICS
+======================================================================
+  • Average Article Length: 2576 characters
+  • Median Article Length: 2349 characters
+  • Shortest Article: 0 characters
+  • Longest Article: 21429 characters
+  • Average Summary Length: 702 characters
+  • Articles with Images: 2777 (100.00%)
+
+
+======================================================================
+6. SAMPLE ARTICLE TITLES
+======================================================================
+   1. Menkeu Purbaya Enggan Urus Utang Proyek Kereta Cepat Whoosh, Ini Alasannya
+   2. China Tanggapi Utang Kereta Cepat Whoosh | Purbaya soal Menteri Pakai Maung
+   3. Ma'ruf Amin Berduka: Ismail Haniyeh Pejuang Kemerdekaan Palestina
+   4. Prabowo Minta Purbaya dan Danantara Bereskan Utang Kereta Cepat Whoosh
+   5. Ada Aturan Bagasi Kereta Cepat Whoosh, Cek Sebelum Bepergian!
+   6. Danantara: Penyelesaian Utang Kereta Cepat Whoosh Bukan Hanya Restrukturisasi
+   7. Sinergi Gojek & Whoosh Tawarkan Diskon Khusus Perjalanan ke Stasiun
+   8. Aneka Jurus Memangkas Utang Kereta Whoosh
+   9. Ada Diskon Tiket Whoosh untuk Keberangkatan 22-24 September, Cek Infonya!
+  10. Whoosh Kasih Promo Diskon Tiket, Ini Cara Mendapatkannya
+
+
+======================================================================
+7. KEY INSIGHTS
+======================================================================
+  • Most Active News Source: finance.detik.com with 640 articles
+  • Most Covered Topic: Operations with 551 articles
+  • Coverage Period: 2015-05-05 to 2025-10-31
+  • Corruption/KPK Related: 141 articles (5.08%)
+  • Recent Coverage (2025): 1234 articles
+
+======================================================================
+END OF REPORT
+======================================================================

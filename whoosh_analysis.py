@@ -255,8 +255,8 @@ def create_visualizations(df, domain_counts, yearly, topic_counts, top_keywords)
         ax9.set_title('Articles in 2025 by Month', fontsize=12, fontweight='bold')
 
     plt.tight_layout()
-    plt.savefig('news_portal/whoosh_analysis_comprehensive.png', dpi=300, bbox_inches='tight')
-    print("✓ Saved: news_portal/whoosh_analysis_comprehensive.png")
+    plt.savefig('analysis_results/whoosh_analysis_comprehensive.png', dpi=300, bbox_inches='tight')
+    print("✓ Saved: analysis_results/whoosh_analysis_comprehensive.png")
 
     # Create WordCloud
     create_wordcloud(df)
@@ -296,8 +296,8 @@ def create_wordcloud(df):
     plt.axis('off')
     plt.title('Whoosh News Articles - Word Cloud', fontsize=20, fontweight='bold', pad=20)
     plt.tight_layout(pad=0)
-    plt.savefig('news_portal/whoosh_wordcloud.png', dpi=300, bbox_inches='tight')
-    print("✓ Saved: news_portal/whoosh_wordcloud.png")
+    plt.savefig('analysis_results/whoosh_wordcloud.png', dpi=300, bbox_inches='tight')
+    print("✓ Saved: analysis_results/whoosh_wordcloud.png")
     plt.close()
 
 def create_detailed_report(df, stats, domain_counts, topic_counts, top_keywords):
@@ -381,10 +381,10 @@ def create_detailed_report(df, stats, domain_counts, topic_counts, top_keywords)
 
     # Save report
     report_text = '\n'.join(report)
-    with open('news_portal/whoosh_analysis_report.txt', 'w', encoding='utf-8') as f:
+    with open('analysis_results/whoosh_analysis_report.txt', 'w', encoding='utf-8') as f:
         f.write(report_text)
 
-    print("✓ Saved: news_portal/whoosh_analysis_report.txt")
+    print("✓ Saved: analysis_results/whoosh_analysis_report.txt")
 
     return report_text
 
@@ -417,9 +417,9 @@ def main():
     print("ANALYSIS COMPLETE!")
     print("="*70)
     print("\nGenerated files:")
-    print("  1. news_portal/whoosh_analysis_comprehensive.png - Main visualization")
-    print("  2. news_portal/whoosh_wordcloud.png - Word cloud")
-    print("  3. news_portal/whoosh_analysis_report.txt - Detailed text report")
+    print("  1. analysis_results/whoosh_analysis_comprehensive.png - Main visualization")
+    print("  2. analysis_results/whoosh_wordcloud.png - Word cloud")
+    print("  3. analysis_results/whoosh_analysis_report.txt - Detailed text report")
     print("\n" + "="*70)
 
 if __name__ == "__main__":
