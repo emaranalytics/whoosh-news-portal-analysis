@@ -58,7 +58,7 @@ htmlcov/
 .scrapy
 
 # Selenium
-*.png
+
 *.html
 chromedriver
 geckodriver
