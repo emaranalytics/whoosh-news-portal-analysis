@@ -64,12 +64,9 @@ chromedriver
 geckodriver
 *.log
 
-# Project specific
-batch_job_info.json
-batch_input.jsonl
-batch_output.jsonl
-*.csv
-!requirements.txt
+
+
+requirements.txt
 
 # But keep example CSVs or specific important CSVs if needed
 # Uncomment if you want to track specific CSVs:
