@@ -187,7 +187,7 @@ News Analysis/
 ### 1. Clone or Download the Project
 
 ```bash
-cd "News Analysis"
+cd "whoosh-news-portal-analysis"
 ```
 
 ### 2. Create Virtual Environment (Recommended)
